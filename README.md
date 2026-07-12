@@ -13,7 +13,7 @@ class darshi1337():
   def __init__(self):
     self.name = "Priyadarshi Annupam";
     self.username = "darshi1337";
-    self.location = "Varanasi, India";
+    self.location = "Gurgaon, India";
   
   def __str__(self):
     return self.name
