@@ -1,5 +1,3 @@
-<h1 align="center">Welcome</h1>
-
 <p align="center">
   <img alt="darshi1337 3D contribution calendar" src="./profile-3d-contrib/profile-green.svg" width="100%" />
 </p>
