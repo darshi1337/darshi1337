@@ -18,8 +18,10 @@
   </picture>
 </p>
 
-```python
-class darshi1337():
+<table>
+  <tr>
+    <td valign="top">
+      <pre><code class="language-python">class darshi1337():
 
   def __init__(self):
     self.name = "Priyadarshi Annupam";
@@ -30,5 +32,10 @@ class darshi1337():
     return self.name
 
 if __name__ == '__main__':
-    me = darshi1337()
-```
+    me = darshi1337()</code></pre>
+    </td>
+    <td valign="top" align="right">
+      <img src="koi/koi.gif" width="200" alt="My koi" />
+    </td>
+  </tr>
+</table>
