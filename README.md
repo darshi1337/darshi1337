@@ -1,6 +1,10 @@
 <h1 align="center">Welcome</h1>
 
 <p align="center">
+  <img alt="darshi1337 3D contribution calendar" src="./profile-3d-contrib/profile-green.svg" width="100%" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
