@@ -24,15 +24,11 @@ jobs:
         with:
           body: white
           output-dir: koi
-          # To write a line about today's koi into README.md between
-          # <!-- koi-line:start --> and <!-- koi-line:end --> markers:
-          #   readme-path: README.md
       - name: Commit the koi if it changed
         shell: bash
         run: |
+          git pull --rebase origin main
           git add koi/koi.gif
-          # If you set readme-path above, also stage the README:
-          #   git add koi/koi.gif README.md
           if git diff --cached --quiet; then
             echo "The koi is unchanged; nothing to commit."
             exit 0
